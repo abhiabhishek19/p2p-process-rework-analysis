@@ -1,0 +1,17 @@
+﻿# Python & uv
+.venv/
+__pycache__/
+*.pyc
+
+# Secrets & raw data
+.env
+data/raw/*
+!data/raw/.gitkeep
+data/
+
+# IDE & AI Agent files (NEVER push to public repo)
+GEMINI.md
+.agents/
+.vscode/
+
+.python-version
